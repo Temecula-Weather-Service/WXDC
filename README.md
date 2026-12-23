@@ -12,4 +12,4 @@ Currently, the project is buggy and is being debugged. It is in its Alpha stages
 
 
 NetCDF-Java has its own license, and anything with a license is inside src/licenses. 
-This project is currently being maintained by only one user.
+This project is currently being maintained by only one user, and developers can help contribute to it by forking, editing the code, and making a pull request! 
