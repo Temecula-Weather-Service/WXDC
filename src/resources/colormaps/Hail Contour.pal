@@ -1,0 +1,12 @@
+; Made with the WxTools Color Table Creator
+Product: MEHS
+Units: INCH
+Scale: 0.03937
+Step: 0.25
+RF: 64 64 64
+
+Color4: 0 95 94 97 90
+Color4: 0.5 219 214 255 190 148 154 240 255
+Color: 1.5 148 154 240 36 83 255
+Color: 2 36 83 255 50 247 251
+Color: 4 50 247 251 0 75 77

@@ -1,0 +1,12 @@
+; WXDC color table, made for this project
+Units: kg/m2
+Color4 0 0 0 0 0
+Color4 0.5 0 0 0 0
+Color4 1 96 112 128 255
+Color4 10 56 144 176 255
+Color4 20 64 168 88 255
+Color4 30 216 208 64 255
+Color4 40 232 136 48 255
+Color4 55 200 48 56 255
+Color4 65 176 72 176 255
+Color4 80 240 240 240 255

@@ -1,0 +1,25 @@
+; Made with the WxTools Color Table Creator
+Product: ET
+Units: KFT
+Scale: 3.281
+Step: 5
+RF: 64 64 64
+
+Color: 5 38 38 38 79 121 176
+Color: 6 79 121 176 62 240 240
+Color: 10 62 240 240 68 202 102
+Color: 13 68 202 102 0 128 38
+Color: 15 0 128 38 0 46 5
+Color: 20 0 46 5 190 204 0
+Color: 23 190 204 0 255 234 0
+Color: 25 255 234 0 255 174 0
+Color: 30 255 174 0 255 123 0
+Color: 40 255 123 0 255 51 0
+Color: 45 255 51 0 117 0 0
+Color: 50 117 0 0 184 0 80
+Color: 54 184 0 80 255 0 200
+Color: 55 255 0 200 254 48 253
+Color: 60 254 48 253 212 240 254
+Color: 64 212 240 254
+Color: 65 255 255 255
+Color: 70 255 255 255

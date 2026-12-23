@@ -1,0 +1,10 @@
+; WXDC color table, made for this project
+Units: hPa
+Color4 960 104 24 72 230
+Color4 980 176 56 80 230
+Color4 995 232 144 72 230
+Color4 1008 232 224 168 230
+Color4 1013 238 238 238 230
+Color4 1020 152 200 216 230
+Color4 1032 56 120 184 230
+Color4 1050 40 48 120 230

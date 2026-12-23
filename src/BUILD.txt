@@ -1,0 +1,8 @@
+Satellite tab: real GOES ABI data (NetCDF4 from NOAA's AWS buckets).
+Needs netcdfAll-5.x jar on the classpath.
+
+WXDC model fields use one original adaptive colour ramp stretched across each
+grid's finite minimum and maximum. See ../COPYRIGHT_AND_ASSET_AUDIT.md.
+
+Third-party NetCDF-Java notices are included in the JAR under META-INF and in
+src/licenses/netcdf-java. Review those notices before redistribution.

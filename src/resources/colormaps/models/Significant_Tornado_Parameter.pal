@@ -1,0 +1,11 @@
+; WXDC color table, made for this project
+Units: 
+Color4 0 0 0 0 0
+Color4 0.2 0 0 0 0
+Color4 0.5 152 168 176 230
+Color4 1 88 168 96 230
+Color4 2 224 208 64 230
+Color4 4 232 120 48 230
+Color4 6 200 40 56 230
+Color4 9 168 56 168 230
+Color4 15 244 224 244 230

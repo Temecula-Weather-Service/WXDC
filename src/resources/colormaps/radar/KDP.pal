@@ -1,0 +1,10 @@
+; WXDC color table, made for this project
+Units: deg/km
+Color4 -2 96 104 120 255
+Color4 0 176 176 176 255
+Color4 0.3 72 144 200 255
+Color4 1 64 176 112 255
+Color4 2 216 208 72 255
+Color4 3 232 128 48 255
+Color4 5 200 48 72 255
+Color4 10 232 144 224 255

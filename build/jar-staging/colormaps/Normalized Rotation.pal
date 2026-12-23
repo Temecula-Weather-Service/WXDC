@@ -1,0 +1,17 @@
+; Made with the WxTools Color Table Creator
+Product: NROT
+Units: NROT
+Step: 0.5
+RF: 64 64 64
+
+Color: 3 253 253 255
+Color: 2.5 253 253 255 253 253 255
+Color: 2 109 0 117 253 253 255
+Color: 1 238 0 255 109 0 117
+Color: 0.5 4 0 255
+Color4: 0.2 4 0 255 0 4 0 255 255
+Color4: 0 30 30 62 0 30 30 62 0
+Color4: -0.5 25 0 0 255 25 0 0 0
+Color: -1 138 0 0 25 0 0
+Color: -1.5 255 0 0 138 0 0
+Color: -2 255 0 0 255 0 0

@@ -1,0 +1,11 @@
+; WXDC color table, made for this project
+Units: kt
+Color4 0 232 236 238 230
+Color4 15 176 200 216 230
+Color4 30 88 152 192 230
+Color4 48 64 168 104 230
+Color4 68 216 200 72 230
+Color4 90 232 128 56 230
+Color4 112 200 48 64 230
+Color4 135 152 56 152 230
+Color4 150 240 216 240 230

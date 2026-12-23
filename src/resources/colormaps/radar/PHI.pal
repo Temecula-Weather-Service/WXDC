@@ -1,0 +1,9 @@
+; WXDC color table, made for this project
+Units: deg
+Color4 0 59 76 192 255
+Color4 60 47 184 200 255
+Color4 120 72 184 80 255
+Color4 180 224 208 64 255
+Color4 240 232 104 56 255
+Color4 300 176 64 176 255
+Color4 360 59 76 192 255

@@ -1,0 +1,12 @@
+; WXDC color table, made for this project
+Units: J/kg
+Color4 0 0 0 0 0
+Color4 50 0 0 0 0
+Color4 100 144 160 168 230
+Color4 500 88 160 184 230
+Color4 1000 72 168 88 230
+Color4 2000 224 208 64 230
+Color4 3000 232 120 48 230
+Color4 4000 200 40 56 230
+Color4 5000 168 56 168 230
+Color4 7000 244 224 244 230

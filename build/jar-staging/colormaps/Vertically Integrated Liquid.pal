@@ -1,0 +1,19 @@
+; Made with the WxTools Color Table Creator
+Product: VIL
+Units: kg/m2
+Step: 5
+RF: 64 64 64
+
+Color4: 0 5 46 8 90 5 46 8 190
+Color4: 5 5 46 8 190 9 83 14 255
+Color: 20 9 83 14 117 215 20
+Color: 30 117 215 20 212 240 0
+Color: 35 212 240 0 250 235 0
+Color: 40 250 235 0 250 208 0
+Color: 50 250 208 0 255 0 0
+Color: 55 255 0 0 83 4 4
+Color: 62 83 4 4 234 0 255
+Color: 67 234 0 255 113 0 179
+Color: 70 113 0 179 23 2 100
+Color: 75 23 2 100 255 255 255
+Color: 80 255 255 255 255 255 255

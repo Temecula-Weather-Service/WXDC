@@ -1,0 +1,17 @@
+Product: KDP
+Units: Deg/km
+Step: 1
+Scale: 1
+Offset: 0
+
+Color: -2 29 29 29
+Color: -0.9 252 252 251
+Color: 0 19 28 101
+Color: 1 0 253 0
+Color: 2 28 51 0
+Color: 2.5 252 251 0
+Color: 4 252 125 0
+Color: 6 95 2 0
+Color: 10 250 140 250
+
+RF: 103 0 158

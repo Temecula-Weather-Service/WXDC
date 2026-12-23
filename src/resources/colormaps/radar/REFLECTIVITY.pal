@@ -1,0 +1,15 @@
+; WXDC color table, made for this project
+Units: dBZ
+Color4 -30 0 0 0 0
+Color4 4.5 0 0 0 0
+Color4 5 138 154 168 255
+Color4 15 79 127 184 255
+Color4 20 47 167 160 255
+Color4 30 46 158 79 255
+Color4 35 217 208 74 255
+Color4 45 232 137 47 255
+Color4 50 214 58 47 255
+Color4 60 163 32 107 255
+Color4 65 224 90 216 255
+Color4 70 242 242 242 255
+Color4 75 159 216 232 255

@@ -1,0 +1,11 @@
+; WXDC color table, made for this project
+Units: m2/s2
+Color4 0 0 0 0 0
+Color4 20 0 0 0 0
+Color4 25 136 160 176 230
+Color4 50 72 160 160 230
+Color4 75 216 200 72 230
+Color4 100 232 120 48 230
+Color4 150 200 40 56 230
+Color4 250 168 56 168 230
+Color4 400 244 224 244 230
